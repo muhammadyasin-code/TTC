@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+}
+
+.btn {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 5px 10px;
+    border: 1px solid #888aff;
+}
+
+.btn:hover {
+    background-color: rgb(0, 225, 255);
+    border-radius: 5px;
+    border-color: rgb(0, 105, 119);
+}
+
+/* Header */
+header {
+    background-color: #888aff;
+}
+
+header .container h2 {
+    font-size: 50px;
+    text-transform: uppercase;
+    font-weight: 800;
+    color: rgb(0, 0, 255);
+}
+
+header .container ul {
+    list-style-type: none;
+    margin: 0;
+}
+
+header .container ul li {
+    display: inline-block;
+}
+
+header .container ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-left: 30px;
+    padding: 5px 10px;
+    border: 1px solid transparent;
+
+}
+
+header .container ul li a:hover {
+    background-color: rgb(0, 225, 255);
+    border-radius: 5px;
+    border-color: rgb(0, 105, 119);
+}
+
+header .container .col-9 {
+    align-content: center;
+}
+
+.slider .carousel-caption {
+    background-color: rgba(0, 0, 0, 0.600);
+    color: yellow;
+    border: 1px solid blue;
+    border-radius: 15px;
+    margin-bottom: 220px;
+}
+.py-5 .card {
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 255, 0.300);
+}
+.py-5 .card:hover {
+    box-shadow: 0px 0px 10px 0px blue;
+}
+.gallery .container img{
+    opacity: 0.7;
+}
+.gallery .container img:hover{
+    opacity: 1;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+}
+
+footer .container p a {
+    text-decoration: none;
+    color: rgb(0, 0, 255);
+    font-weight: 900;
+}
+
+/* FAQ Page */
+.faq {
+    max-width: 600px;
+    margin: auto;
+}
+
+.question {
+    background: rgb(0, 225, 255);
+    color: black;
+    padding: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.question:hover {
+    background-color: rgb(0, 105, 119);
+    color: white;
+}
+
+.answer {
+    display: none;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}

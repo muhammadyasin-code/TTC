@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FAQ</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Custom css link  -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-3">
+                    <h2>TTC</h2>
+                </div>
+                <div class="col-9 text-end">
+                    <ul>
+                        <li><a href="index.html" target="_blank">Home</a></li>
+                        <li><a href="about.html" target="_blank">About us</a></li>
+                        <li><a href="contant.html" target="_blank">Contact us</a></li>
+                        <li><a href="faq.html" target="_blank">FAQ</a></li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="faq">
+
+                <div class="question" onclick="toggleAnswer(0)">1. What courses are offered at the Technical Training
+                    Center?</div>
+                <div class="answer">Technical Training Centers usually offer skill-based courses such as welding,
+                    electrical work, computer operation, mechanical maintenance, refrigeration and air conditioning,
+                    automotive servicing, and more. The available courses may vary depending on the center.</div>
+
+                <div class="question" onclick="toggleAnswer(1)">2. Who can apply for admission?</div>
+                <div class="answer">
+                    Most centers accept students who have completed at least the secondary school level. Some short
+                    courses may have flexible requirements, allowing anyone interested in learning technical skills to
+                    apply.</div>
+
+                <div class="question" onclick="toggleAnswer(2)">3. How long do the training programs last?</div>
+                <div class="answer">
+                    Training duration typically ranges from 3 months to 2 years, depending on the course. Short-term
+                    programs focus on basic skills, while longer programs provide advanced technical knowledge and
+                    hands-on experience.</div>
+
+                <div class="question" onclick="toggleAnswer(3)">4. Are the courses more practical or theoretical?</div>
+                <div class="answer">
+                    Technical Training Centers focus heavily on practical learning. Students spend a significant amount
+                    of time in workshops and labs to develop real-world skills, supported by essential theoretical
+                    lessons.</div>
+
+                <div class="question" onclick="toggleAnswer(4)">5. Do Technical Training Centers help with job
+                    placement?</div>
+                <div class="answer">
+                    Many centers provide career support such as internship opportunities, industry connections, and job
+                    placement assistance to help graduates find employment locally or abroad.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Foooter -->
+    <footer class="bg-dark py-3">
+        <div class="container text-center text-light">
+            <p class="m-0">@Copyright 2026 <a href="index.html">TTC</a>, All Rights Reserved, Designed by Muhammad
+                Yasin.</p>
+            <hr>
+            <p id="datetime" class="text-light m-0"></p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="custom.js"></script>
+</body>
+
+</html>
